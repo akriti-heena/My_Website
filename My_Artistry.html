@@ -1,102 +1,333 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    
-  <link rel="stylesheet" href="assets/css/projects.css" />
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Projects | Luxury Portfolio</title>
+
+  <title>My Artistry | Akriti HeenaMakeover</title>
+
+  <link rel="stylesheet" href="assets/css/My_Artistry.css" />
+
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="assets/css/projects.css" />
 </head>
+
 <body>
 
+  <!-- NAVBAR -->
   <nav class="navbar">
     <div class="nav-container">
-      <a href="index.html" class="nav-logo">LUX<span>URY</span></a>
+
+      <a href="index.html" class="nav-logo">
+        <div class="logo-circle">
+          <img src="assets/images/logo/logo (2).png" alt="Akriti Logo">
+        </div>
+        Akriti HeenaMakeover
+      </a>
+
       <ul class="nav-links" id="navLinks">
-         <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About Artist</a></li>
-        <li><a href="My_Artistry.html">My Artistry</a></li>
+        <li><a href="My_Artistry.html" class="active">My Artistry</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
-      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
-      <button class="hamburger" id="hamburger" onclick="toggleMenu()"><span></span><span></span><span></span></button>
+
+      <button class="theme-toggle" id="themeToggle" onclick="toggleTheme()">
+        <i class="fas fa-moon"></i>
+      </button>
+
+      <button class="hamburger" id="hamburger" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
     </div>
   </nav>
 
-  <section>
+
+  <!-- ARTISTRY SECTION -->
+  <section class="artistry-section">
+
     <div class="container">
-      <h2 class="section-title">My <span>Projects</span></h2>
-      <p class="section-subtitle">Curated selection of premium digital work</p>
 
+      <h2 class="section-title">My <span>Artistry</span></h2>
+
+      <p class="section-subtitle">
+        Every look is a story of beauty, creativity and perfection.
+      </p>
+
+
+      <!-- FILTER BUTTONS -->
       <div class="filter-buttons">
+
         <button class="filter-btn active" data-filter="all">All</button>
-        <button class="filter-btn" data-filter="web">Web Design</button>
-        <button class="filter-btn" data-filter="app">Mobile App</button>
-        <button class="filter-btn" data-filter="brand">Branding</button>
+
+        <button class="filter-btn" data-filter="bridal">
+          Bridal Makeup
+        </button>
+
+        <button class="filter-btn" data-filter="hd">
+          HD Makeup
+        </button>
+
+        <button class="filter-btn" data-filter="nonhd">
+          Non-HD Makeup
+        </button>
+
+        <button class="filter-btn" data-filter="mehndi">
+          Mehndi
+        </button>
+
       </div>
 
+
+      <!-- ARTISTRY GALLERY -->
       <div class="projects-grid">
-        <div class="project-card" data-category="web">
-          <div class="project-image"><img src="assets/images/projects/p1.jpg" alt="Project 1" /></div>
+
+        <div class="project-card" data-category="bridal">
+          <div class="project-image">
+            <img src="assets/images/gallery/2.jpeg" alt="Bridal Makeup">
+          </div>
           <div class="project-content">
-            <h3>Elegance Store</h3>
-            <p>A luxury e-commerce experience with smooth animations and gold accents.</p>
-            <div class="project-tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span></div>
-            <div class="project-links"><a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a><a href="#"><i class="fab fa-github"></i> Source</a></div>
+            <h3>Bridal Makeup</h3>
+            <p>Elegant bridal looks for your special moments.</p>
+            <span class="tag">Bridal</span>
           </div>
         </div>
 
-        <div class="project-card" data-category="app">
-          <div class="project-image"><img src="assets/images/projects/p2.jpg" alt="Project 2" /></div>
+
+        <div class="project-card" data-category="hd">
+          <div class="project-image">
+            <img src="assets/images/gallery/3.jpeg" alt="HD Makeup">
+          </div>
           <div class="project-content">
-            <h3>Elite App UI</h3>
-            <p>Premium mobile interface designed for high-end fashion brands.</p>
-            <div class="project-tags"><span class="tag">Figma</span><span class="tag">UI/UX</span></div>
-            <div class="project-links"><a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a><a href="#"><i class="fab fa-github"></i> Source</a></div>
+            <h3>HD Makeup</h3>
+            <p>Flawless makeup with a beautiful professional finish.</p>
+            <span class="tag">HD Makeup</span>
           </div>
         </div>
 
-        <div class="project-card" data-category="brand">
-          <div class="project-image"><img src="assets/images/projects/p3.jpg" alt="Project 3" /></div>
+
+        <div class="project-card" data-category="nonhd">
+          <div class="project-image">
+            <img src="assets/images/gallery/4.jpeg" alt="Non HD Makeup">
+          </div>
           <div class="project-content">
-            <h3>Royal Identity</h3>
-            <p>Complete brand identity for a luxury watch company.</p>
-            <div class="project-tags"><span class="tag">Branding</span><span class="tag">Logo</span><span class="tag">Print</span></div>
-            <div class="project-links"><a href="#"><i class="fas fa-external-link-alt"></i> Live Demo</a><a href="#"><i class="fab fa-github"></i> Source</a></div>
+            <h3>Non-HD Makeup</h3>
+            <p>Beautiful makeup looks for every occasion.</p>
+            <span class="tag">Non-HD</span>
           </div>
         </div>
+
+
+        <div class="project-card" data-category="mehndi">
+          <div class="project-image">
+            <img src="assets/images/gallery/5.jpeg" alt="Mehndi Design">
+          </div>
+          <div class="project-content">
+            <h3>Mehndi Art</h3>
+            <p>Traditional and creative mehndi designs.</p>
+            <span class="tag">Mehndi</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="bridal">
+          <div class="project-image">
+            <img src="assets/images/gallery/6.jpeg" alt="Bridal Look">
+          </div>
+          <div class="project-content">
+            <h3>Bridal Look</h3>
+            <p>Graceful and stunning bridal transformations.</p>
+            <span class="tag">Bridal</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="hd">
+          <div class="project-image">
+            <img src="assets/images/gallery/7.jpeg" alt="HD Bridal Look">
+          </div>
+          <div class="project-content">
+            <h3>HD Bridal Look</h3>
+            <p>Premium makeup for your memorable occasions.</p>
+            <span class="tag">HD Makeup</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="mehndi">
+          <div class="project-image">
+            <img src="assets/images/gallery/8.jpeg" alt="Mehndi Art">
+          </div>
+          <div class="project-content">
+            <h3>Mehndi Design</h3>
+            <p>Beautiful henna patterns with artistic details.</p>
+            <span class="tag">Mehndi</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="nonhd">
+          <div class="project-image">
+            <img src="assets/images/gallery/9.jpeg" alt="Makeup Look">
+          </div>
+          <div class="project-content">
+            <h3>Elegant Makeup</h3>
+            <p>Soft and elegant makeup for special occasions.</p>
+            <span class="tag">Non-HD</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="bridal">
+          <div class="project-image">
+            <img src="assets/images/gallery/10.jpeg" alt="Bridal Beauty">
+          </div>
+          <div class="project-content">
+            <h3>Bridal Beauty</h3>
+            <p>Enhancing natural beauty with a bridal touch.</p>
+            <span class="tag">Bridal</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="hd">
+          <div class="project-image">
+            <img src="assets/images/gallery/11.jpeg" alt="Professional HD Makeup">
+          </div>
+          <div class="project-content">
+            <h3>Professional Makeup</h3>
+            <p>Beautifully finished makeup with attention to detail.</p>
+            <span class="tag">HD Makeup</span>
+          </div>
+        </div>
+
+
+        <div class="project-card" data-category="mehndi">
+          <div class="project-image">
+            <img src="assets/images/gallery/13.jpeg" alt="Henna Design">
+          </div>
+          <div class="project-content">
+            <h3>Henna Art</h3>
+            <p>Creative mehndi artistry for every celebration.</p>
+            <span class="tag">Mehndi</span>
+          </div>
+        </div>
+
       </div>
+
     </div>
   </section>
 
+
+  <!-- FOOTER -->
   <footer class="footer">
+
     <div class="container">
-      <div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div>
-      <div class="footer-social"><a href="#"><i class="fab fa-github"></i></a><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-twitter"></i></a><a href="#"><i class="fab fa-instagram"></i></a></div>
-      <p>&copy; 2026 Your Name. All rights reserved.</p>
+
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About Artist</a>
+        <a href="My_Artistry.html">My Artistry</a>
+        <a href="contact.html">Contact</a>
+      </div>
+
+      <div class="footer-social">
+
+        <a href="https://www.instagram.com/akriti_hennamakover?utm_source=ig_web_button_share_sheet&lqvp=ZDNlZDc0MzIxNw==">
+          <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://www.facebook.com/profile.php?id=61578568689920">
+          <i class="fab fa-facebook"></i>
+        </a>
+
+        <a href="#">
+          <i class="fab fa-pinterest"></i>
+        </a>
+
+      </div>
+
+      <p>&copy; 2026 Akriti HeenaMakeover. All rights reserved.</p>
+
     </div>
+
   </footer>
 
-  <script>
-    function toggleMenu(){document.getElementById('navLinks').classList.toggle('active');}
-    function toggleTheme(){var h=document.documentElement;var c=h.getAttribute('data-theme');var n=c==='light'?'dark':'light';h.setAttribute('data-theme',n);localStorage.setItem('theme',n);document.querySelector('#themeToggle i').className=n==='light'?'fas fa-sun':'fas fa-moon';}
-    var s=localStorage.getItem('theme');if(s){document.documentElement.setAttribute('data-theme',s);if(s==='light')document.querySelector('#themeToggle i').className='fas fa-sun';}
 
-    var filterBtns=document.querySelectorAll('.filter-btn');
-    var projectCards=document.querySelectorAll('.project-card');
-    filterBtns.forEach(function(btn){
-      btn.addEventListener('click',function(){
-        filterBtns.forEach(function(b){b.classList.remove('active');});
-        btn.classList.add('active');
-        var filter=btn.getAttribute('data-filter');
-        projectCards.forEach(function(card){
-          if(filter==='all'||card.getAttribute('data-category')===filter){card.style.display='block';}else{card.style.display='none';}
+  <!-- JAVASCRIPT -->
+  <script>
+
+    // MOBILE MENU
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+
+    // DARK / LIGHT THEME
+    function toggleTheme() {
+
+      var h = document.documentElement;
+      var c = h.getAttribute('data-theme');
+
+      var n = c === 'light' ? 'dark' : 'light';
+
+      h.setAttribute('data-theme', n);
+      localStorage.setItem('theme', n);
+
+      document.querySelector('#themeToggle i').className =
+        n === 'light' ? 'fas fa-sun' : 'fas fa-moon';
+
+    }
+
+    var s = localStorage.getItem('theme');
+
+    if (s) {
+      document.documentElement.setAttribute('data-theme', s);
+
+      if (s === 'light') {
+        document.querySelector('#themeToggle i').className = 'fas fa-sun';
+      }
+    }
+
+
+    // ARTISTRY FILTER
+    var filterBtns = document.querySelectorAll('.filter-btn');
+    var projectCards = document.querySelectorAll('.project-card');
+
+    filterBtns.forEach(function(btn) {
+
+      btn.addEventListener('click', function() {
+
+        filterBtns.forEach(function(b) {
+          b.classList.remove('active');
         });
+
+        btn.classList.add('active');
+
+        var filter = btn.getAttribute('data-filter');
+
+        projectCards.forEach(function(card) {
+
+          if (
+            filter === 'all' ||
+            card.getAttribute('data-category') === filter
+          ) {
+            card.style.display = 'block';
+          } else {
+            card.style.display = 'none';
+          }
+
+        });
+
       });
+
     });
+
   </script>
+
 </body>
 </html>
